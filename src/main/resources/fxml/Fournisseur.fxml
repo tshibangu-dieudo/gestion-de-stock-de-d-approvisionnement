@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.examens.controller.FournisseurController"
+      spacing="15">
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label text="🏢 Gestion des Fournisseurs" style="-fx-font-size: 22px; -fx-text-fill: #2c3e50; -fx-font-weight: bold;"/>
+
+    <!-- Barre de recherche -->
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Label text="Rechercher:"/>
+        <TextField fx:id="txtRecherche" promptText="Nom, téléphone, email, adresse..." prefWidth="300"/>
+        <Region HBox.hgrow="ALWAYS"/>
+        <Button fx:id="btnActualiser" text="🔄 Actualiser" style="-fx-background-color: #3498db; -fx-text-fill: white;"/>
+    </HBox>
+
+    <!-- Formulaire -->
+    <VBox spacing="10" style="-fx-background-color: #ecf0f1; -fx-padding: 15; -fx-background-radius: 5;">
+        <Label text="Informations du fournisseur" style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+        
+        <GridPane hgap="10" vgap="10">
+            <Label text="Nom:" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+            <TextField fx:id="txtNom" promptText="Nom du fournisseur" prefWidth="250" 
+                       GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+            
+            <Label text="Téléphone:" GridPane.columnIndex="2" GridPane.rowIndex="0"/>
+            <TextField fx:id="txtTelephone" promptText="Ex: 0123456789" prefWidth="200" 
+                       GridPane.columnIndex="3" GridPane.rowIndex="0"/>
+            
+            <Label text="Email:" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+            <TextField fx:id="txtEmail" promptText="email@exemple.com" prefWidth="250" 
+                       GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+            
+            <Label text="Adresse:" GridPane.columnIndex="2" GridPane.rowIndex="1"/>
+            <TextField fx:id="txtAdresse" promptText="Adresse complète" prefWidth="200" 
+                       GridPane.columnIndex="3" GridPane.rowIndex="1"/>
+        </GridPane>
+        
+        <HBox spacing="10" alignment="CENTER_LEFT">
+            <Button fx:id="btnAjouter" text="➕ Ajouter" style="-fx-background-color: #27ae60; -fx-text-fill: white;"/>
+            <Button fx:id="btnModifier" text="✏️ Modifier" style="-fx-background-color: #f39c12; -fx-text-fill: white;"/>
+            <Button fx:id="btnSupprimer" text="🗑️ Supprimer" style="-fx-background-color: #e74c3c; -fx-text-fill: white;"/>
+            <Button fx:id="btnVider" text="🔄 Vider" style="-fx-background-color: #95a5a6; -fx-text-fill: white;"/>
+        </HBox>
+    </VBox>
+
+    <!-- Tableau -->
+    <TableView fx:id="tableFournisseur" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="colId" text="ID" prefWidth="50"/>
+            <TableColumn fx:id="colNom" text="Nom" prefWidth="200"/>
+            <TableColumn fx:id="colTelephone" text="Téléphone" prefWidth="150"/>
+            <TableColumn fx:id="colEmail" text="Email" prefWidth="200"/>
+            <TableColumn fx:id="colAdresse" text="Adresse" prefWidth="250"/>
+        </columns>
+    </TableView>
+
+    <!-- Pied de page -->
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Label fx:id="lblTotal" text="Total fournisseurs : 0" style="-fx-font-weight: bold;"/>
+    </HBox>
+</VBox>

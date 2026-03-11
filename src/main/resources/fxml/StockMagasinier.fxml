@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.examens.controller.StockControllerMagasinier"
+      spacing="15">
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label text="📦 Stock des Produits" style="-fx-font-size: 22px; -fx-text-fill: #2c3e50; -fx-font-weight: bold;"/>
+
+    <!-- Barre de recherche et actions -->
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Label text="Rechercher:"/>
+        <TextField fx:id="txtRecherche" promptText="Nom, description ou code-barre..." prefWidth="300"/>
+        <Region HBox.hgrow="ALWAYS"/>
+        <Button fx:id="btnAlertes" text="⚠️ Alertes" style="-fx-background-color: #e67e22; -fx-text-fill: white;"/>
+        <Button fx:id="btnActualiser" text="🔄 Actualiser" style="-fx-background-color: #3498db; -fx-text-fill: white;"/>
+    </HBox>
+
+    <!-- Tableau du stock -->
+    <TableView fx:id="tableStock" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="colId" text="ID" prefWidth="50"/>
+            <TableColumn fx:id="colNom" text="Nom" prefWidth="150"/>
+            <TableColumn fx:id="colDescription" text="Description" prefWidth="200"/>
+            <TableColumn fx:id="colPrix" text="Prix" prefWidth="80"/>
+            <TableColumn fx:id="colQuantite" text="Quantité" prefWidth="80"/>
+            <TableColumn fx:id="colSeuil" text="Seuil" prefWidth="80"/>
+            <TableColumn fx:id="colCodeBarre" text="Code-Barre" prefWidth="120"/>
+        </columns>
+    </TableView>
+
+    <!-- Pied de page -->
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Label fx:id="lblTotal" text="Total produits : 0" style="-fx-font-weight: bold;"/>
+    </HBox>
+</VBox>

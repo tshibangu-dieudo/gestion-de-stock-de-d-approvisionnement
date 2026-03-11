@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.examens.controller.UtilisateurController"
+            prefWidth="900" prefHeight="600">
+
+    <!-- ================= FORMULAIRE ================= -->
+    <top>
+        <VBox spacing="10" style="-fx-padding:15;">
+            <Label text="Gestion des Utilisateurs"
+                   style="-fx-font-size:18px; -fx-font-weight:bold;"/>
+
+            <GridPane hgap="10" vgap="10">
+
+                <Label text="Nom :" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                <TextField fx:id="txtNom" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+                <Label text="Username :" GridPane.rowIndex="0" GridPane.columnIndex="2"/>
+                <TextField fx:id="txtUsername" GridPane.rowIndex="0" GridPane.columnIndex="3"/>
+
+                <Label text="Mot de passe :" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                <PasswordField fx:id="txtPassword" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+                <Label text="Rôle :" GridPane.rowIndex="1" GridPane.columnIndex="2"/>
+                <ComboBox fx:id="comboRole" GridPane.rowIndex="1" GridPane.columnIndex="3"/>
+
+                <Label text="Statut :" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+                <ComboBox fx:id="comboStatut" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+            </GridPane>
+
+            <HBox spacing="10">
+                <Button text="Ajouter" fx:id="btnAjouter"/>
+                <Button text="Modifier" fx:id="btnModifier"/>
+                <Button text="Supprimer" fx:id="btnSupprimer"/>
+                <Button text="Vider" fx:id="btnVider"/>
+            </HBox>
+        </VBox>
+    </top>
+
+    <!-- ================= TABLE (sans colonne email) ================= -->
+    <center>
+        <TableView fx:id="tableUtilisateurs">
+            <columns>
+                <TableColumn text="ID" fx:id="colId" prefWidth="80"/>
+                <TableColumn text="Nom" fx:id="colNom" prefWidth="200"/>
+                <TableColumn text="Username" fx:id="colUsername" prefWidth="200"/>
+                <TableColumn text="Rôle" fx:id="colRole" prefWidth="150"/>
+                <TableColumn text="Statut" fx:id="colStatut" prefWidth="150"/>
+            </columns>
+        </TableView>
+    </center>
+
+</BorderPane>

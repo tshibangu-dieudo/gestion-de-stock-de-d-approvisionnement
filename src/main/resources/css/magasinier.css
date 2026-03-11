@@ -1,0 +1,157 @@
+/* ========================================
+   STYLE MAGASINIER - INTERFACE SIMPLIFIÉE
+   ======================================== */
+
+/* Conteneur principal */
+.magasinier-container {
+    -fx-background-color: #ecf0f1;
+    -fx-padding: 25;
+}
+
+/* En-tête de page */
+.page-header {
+    -fx-background-color: white;
+    -fx-padding: 20;
+    -fx-background-radius: 10;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10, 0, 0, 2);
+    -fx-alignment: CENTER;
+}
+
+.page-title {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+}
+
+/* Tableau de stock */
+.stock-table {
+    -fx-background-color: white;
+    -fx-border-color: #bdc3c7;
+    -fx-border-width: 1;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.08), 8, 0, 0, 2);
+}
+
+/* Alerte stock faible */
+.low-stock-row {
+    -fx-background-color: #ffe6e6;
+}
+
+.low-stock-row:hover {
+    -fx-background-color: #ffcccc;
+}
+
+/* Bouton actualiser */
+.refresh-button {
+    -fx-background-color: #3498db;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-padding: 12 25;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(52,152,219,0.3), 8, 0, 0, 2);
+}
+
+.refresh-button:hover {
+    -fx-background-color: #2980b9;
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+/* Badge de statut */
+.status-badge {
+    -fx-background-color: #27ae60;
+    -fx-text-fill: white;
+    -fx-padding: 5 15;
+    -fx-background-radius: 15;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.status-badge-warning {
+    -fx-background-color: #f39c12;
+}
+
+.status-badge-danger {
+    -fx-background-color: #e74c3c;
+}
+
+/* Carte d'information */
+.info-card {
+    -fx-background-color: white;
+    -fx-padding: 20;
+    -fx-background-radius: 10;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10, 0, 0, 2);
+    -fx-spacing: 10;
+}
+
+.info-card-title {
+    -fx-font-size: 14px;
+    -fx-text-fill: #7f8c8d;
+    -fx-font-weight: 500;
+}
+
+.info-card-value {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+}
+
+/* Filtre et recherche */
+.search-box {
+    -fx-background-color: white;
+    -fx-padding: 15;
+    -fx-background-radius: 8;
+    -fx-spacing: 10;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.08), 5, 0, 0, 1);
+}
+
+/* Menu magasinier */
+.magasinier-menu {
+    -fx-background-color: linear-gradient(to bottom, #16a085, #1abc9c);
+    -fx-border-width: 0 3 0 0;
+    -fx-border-color: #27ae60;
+    -fx-padding: 20 10;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 10, 0, 5, 0);
+}
+
+.magasinier-menu-button {
+    -fx-text-fill: white;
+    -fx-font-size: 15px;
+    -fx-font-weight: 500;
+    -fx-background-color: transparent;
+    -fx-padding: 15 20;
+    -fx-alignment: CENTER_LEFT;
+    -fx-cursor: hand;
+    -fx-background-radius: 8;
+}
+
+.magasinier-menu-button:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.2);
+    -fx-translate-x: 5;
+}
+
+.magasinier-menu-button:pressed {
+    -fx-background-color: rgba(255, 255, 255, 0.3);
+}
+
+/* Icônes */
+.icon-label {
+    -fx-font-size: 20px;
+    -fx-text-fill: #3498db;
+}
+
+/* Séparateur */
+.separator-line {
+    -fx-background-color: #bdc3c7;
+    -fx-pref-height: 1;
+}
+
+/* Footer */
+.footer-label {
+    -fx-text-fill: #7f8c8d;
+    -fx-font-size: 12px;
+    -fx-padding: 10;
+}
